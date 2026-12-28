@@ -1,4 +1,4 @@
-# Slides 1.4.6 · Uscorp Tech
+# Slides 1.4.7 · Uscorp Tech
 
 Windows 10–11 x64, gratuito proprietario. Quattro app indipendenti e un gestore unico, senza account obbligatorio per i documenti.
 
@@ -8,7 +8,7 @@ Windows 10–11 x64, gratuito proprietario. Quattro app indipendenti e un gestor
 
 | App | Download |
 | --- | --- |
-| Slides | [Scarica 1.4.6](https://github.com/uscorptech/Slides-Releases/releases/download/v1.4.6/Uscorp-Slides-Setup-1.4.6.exe) |
+| Slides | [Scarica 1.4.7](https://github.com/uscorptech/Slides-Releases/releases/download/v1.4.7/Uscorp-Slides-Setup-1.4.7.exe) |
 
 Interfaccia con comandi finestra integrati, ribbon adattivo e SOFI dentro l'area di lavoro. Write aggiunge due righelli, Cells dimensioni delle righe/colonne e adattamento al doppio clic, Slides un tema classico e note, Folio font CJK. Avanzato apre una copia in un editor LibreOffice dedicato, incluso nell'installer.
 
